@@ -11,10 +11,10 @@ Data = dict(loads(open('Database/Config.json','r').read()))
 AllPost = {}
 SleepForDelPost = 8
 # --------------------------------------------------- Config ------------------------------------------------------------
-UserNameBot = ''  # UserName Bot Bedune @
-Creator = [] # Id Adadi Creator
-ApiID = 12345678 # Api ID
-ApiHash = 'your_api_hash_here' # Api Hash
+UserNameBot = ''  # bot UserName without @ example: telegrambot
+Creator = [] # creators user id
+ApiID = 123456789 # Api ID
+ApiHash = '' # Api Hash
 Token = '' # Token Bot
 Bot = TelegramClient('Bot', ApiID, ApiHash).start(bot_token=Token)
 # ----------------------------------------------------- Bot --------------------------------------------------------------
